@@ -5,9 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>MileleFleet | Brand-New 0 km Export Vehicles &amp; 2027 Landed-Cost Calculator (JAFZA Dubai)</title>
-  <meta name="description" content="Compute 3-second 2027 landed costs across 22 countries, inspect live JAFZA Dubai Matrix FOB pricing on brand-new 0 km LHD and RHD vehicles, listen to 6-language export briefings, and request a verified WhatsApp VIN proforma from Milele Motors FZE.">
+  <meta name="description" content="Compute 3-second 2027 landed costs across 22 countries, generate printable Milele Motors FZE indicative proforma invoices, connect with our Direct JAFZA Desk, and inspect live 0 km LHD and RHD export inventory.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://milelefleet.com/">
+  <link rel="canonical" href="https://export.milele.com/">
+  <link rel="alternate" hreflang="en" href="https://export.milele.com/">
+  <link rel="alternate" hreflang="es" href="https://export.milele.com/south-america-zofri-export/">
+  <link rel="alternate" hreflang="x-default" href="https://export.milele.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="MileleFleet | Brand-New 0 km Vehicles Direct from JAFZA Dubai">
   <meta property="og:description" content="22-country 2027 landed-cost calculator, live JAFZA FOB inventory, 6-language audio briefings, and 6-layer VIN verification from Milele Motors Export Desk.">
@@ -49,6 +52,24 @@
             "ar",
             "ru",
             "sw"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "name": "Nadia Mansour",
+              "contactType": "Global Fleet & Export Sales",
+              "email": "nadia.mansour@milele.com",
+              "telephone": "+971 54 497 7510",
+              "availableLanguage": ["en", "fr", "ar", "es"]
+            },
+            {
+              "@type": "ContactPoint",
+              "name": "Tariq Haddad",
+              "contactType": "Global OEM & Supplier Allocations",
+              "email": "tariq.haddad@milele.com",
+              "telephone": "+971 54 497 7510",
+              "availableLanguage": ["en", "ar", "fr"]
+            }
           ]
         },
         {
@@ -2352,6 +2373,361 @@
       transform: translateY(0);
     }
 
+    /* Instant Proforma Invoice Generator */
+    .pf-layout {
+      display: grid;
+      gap: 24px;
+    }
+
+    .pf-form-grid {
+      display: grid;
+      gap: 14px;
+      padding: 22px;
+    }
+
+    .pf-sheet {
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--gold-line);
+      background: linear-gradient(160deg, rgba(13, 46, 37, 0.96), rgba(6, 25, 20, 0.99));
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .pf-sheet-header {
+      padding: 24px 24px 20px;
+      border-bottom: 1px solid var(--gold-line);
+      background: linear-gradient(135deg, rgba(212, 184, 117, 0.14), rgba(10, 36, 29, 0.9));
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .pf-brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .pf-brand-lockup h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.32rem;
+      font-weight: 400;
+      color: var(--ivory);
+      letter-spacing: 0.02em;
+    }
+
+    .pf-brand-lockup p {
+      margin: 3px 0 0;
+      font-size: 0.77rem;
+      color: var(--mint);
+    }
+
+    .pf-doc-meta {
+      text-align: left;
+      font-size: 0.78rem;
+      color: var(--ivory-muted);
+    }
+
+    .pf-doc-badge {
+      display: inline-block;
+      margin-bottom: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-line);
+      background: rgba(212, 184, 117, 0.14);
+      color: var(--gold);
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .pf-doc-meta div {
+      margin-top: 2px;
+    }
+
+    .pf-sheet-body {
+      padding: 22px 24px 24px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .pf-party-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .pf-party-box {
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(184, 221, 207, 0.15);
+      background: rgba(6, 25, 20, 0.62);
+    }
+
+    .pf-party-box span {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .pf-party-box strong {
+      display: block;
+      margin-top: 5px;
+      font-size: 0.94rem;
+      color: var(--ivory);
+    }
+
+    .pf-party-box p {
+      margin: 4px 0 0;
+      font-size: 0.8rem;
+      color: var(--ivory-muted);
+    }
+
+    .pf-table-wrap {
+      overflow-x: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(184, 221, 207, 0.16);
+    }
+
+    .pf-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 460px;
+    }
+
+    .pf-table th,
+    .pf-table td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid rgba(184, 221, 207, 0.12);
+      font-size: 0.83rem;
+    }
+
+    .pf-table th {
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(16, 55, 45, 0.52);
+    }
+
+    .pf-table td.pf-num,
+    .pf-table th.pf-num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .pf-totals {
+      display: grid;
+      gap: 8px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--gold-line);
+      background: rgba(212, 184, 117, 0.08);
+    }
+
+    .pf-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: var(--ivory-muted);
+    }
+
+    .pf-total-row strong {
+      color: var(--ivory);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pf-total-grand {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--gold-line);
+      font-size: 1.04rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .pf-total-grand strong {
+      font-family: var(--serif);
+      font-size: 1.42rem;
+      color: var(--ivory);
+    }
+
+    .pf-terms-box {
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(184, 221, 207, 0.14);
+      background: rgba(6, 25, 20, 0.56);
+      font-size: 0.78rem;
+      color: var(--ivory-muted);
+      display: grid;
+      gap: 6px;
+    }
+
+    .pf-terms-box strong {
+      color: var(--mint);
+    }
+
+    .pf-sheet-actions {
+      display: grid;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    /* Regional Export Corridors Hub */
+    .corridors-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .corridor-card {
+      padding: 24px 22px;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(184, 221, 207, 0.16);
+      background: linear-gradient(155deg, rgba(16, 55, 45, 0.52), rgba(6, 25, 20, 0.96));
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .corridor-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      background: linear-gradient(155deg, rgba(23, 83, 66, 0.62), rgba(6, 25, 20, 0.98));
+    }
+
+    .corridor-tag {
+      align-self: flex-start;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-line);
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .corridor-card h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.28rem;
+      font-weight: 400;
+      color: var(--ivory);
+      line-height: 1.2;
+    }
+
+    .corridor-card p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--ivory-muted);
+    }
+
+    .corridor-cta {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    /* Your Direct JAFZA Desk */
+    .desk-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .exec-card {
+      padding: 28px 26px;
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--gold-line);
+      background: linear-gradient(155deg, rgba(16, 55, 45, 0.62), rgba(6, 25, 20, 0.96));
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .exec-head {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .exec-avatar {
+      width: 104px;
+      height: 104px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+      flex-shrink: 0;
+    }
+
+    .exec-name {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 1.52rem;
+      font-weight: 400;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    .exec-role {
+      margin: 5px 0 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .exec-mandate {
+      margin: 4px 0 0;
+      font-size: 0.78rem;
+      color: var(--mint);
+      letter-spacing: 0.04em;
+    }
+
+    .exec-bio {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--ivory-muted);
+    }
+
+    .exec-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .exec-pill {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(184, 221, 207, 0.24);
+      background: rgba(6, 25, 20, 0.72);
+      color: var(--mint);
+      font-size: 0.73rem;
+      font-weight: 600;
+    }
+
+    .exec-actions {
+      margin-top: auto;
+      display: grid;
+      gap: 10px;
+    }
+
     /* Responsive Breakpoints */
     @media (min-width: 680px) {
       .container {
@@ -2372,6 +2748,29 @@
 
       .gnv-actions {
         grid-template-columns: 1fr 1fr;
+      }
+
+      .pf-form-grid,
+      .pf-party-grid,
+      .pf-sheet-actions,
+      .exec-actions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .pf-field-full {
+        grid-column: 1 / -1;
+      }
+
+      .pf-doc-meta {
+        text-align: right;
+      }
+
+      .corridors-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .desk-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .cards-grid-3 {
@@ -2407,6 +2806,15 @@
         align-items: start;
       }
 
+      .pf-layout {
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        align-items: start;
+      }
+
+      .corridors-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
       .gnv-results-panel {
         position: sticky;
         top: 90px;
@@ -2429,6 +2837,107 @@
         transition-duration: 0.01ms !important;
       }
     }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 14mm;
+      }
+
+      html,
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+      }
+
+      .site-header,
+      .site-footer,
+      .gnv-toast,
+      .hero-section,
+      #calculator,
+      #corridors,
+      #customs,
+      #inventory,
+      #media,
+      #direct-desk,
+      #verification,
+      .no-print {
+        display: none !important;
+      }
+
+      #proforma {
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      #proforma .container {
+        width: 100% !important;
+        max-width: none !important;
+        padding: 0 !important;
+      }
+
+      .pf-layout {
+        display: block !important;
+      }
+
+      .pf-sheet {
+        border: 1px solid #cbd5e1 !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        box-shadow: none !important;
+        color: #111827 !important;
+      }
+
+      .pf-sheet-header {
+        background: #f8fafc !important;
+        border-bottom: 2px solid #0f3d31 !important;
+      }
+
+      .brand-emblem {
+        border-color: #0f3d31 !important;
+        color: #0f3d31 !important;
+        background: #ffffff !important;
+      }
+
+      .pf-brand-lockup h3,
+      .pf-party-box strong,
+      .pf-total-row strong,
+      .pf-total-grand strong,
+      .pf-table td {
+        color: #111827 !important;
+      }
+
+      .pf-brand-lockup p,
+      .pf-doc-meta,
+      .pf-party-box p,
+      .pf-total-row,
+      .pf-terms-box {
+        color: #374151 !important;
+      }
+
+      .pf-doc-badge,
+      .pf-party-box span,
+      .pf-table th,
+      .pf-total-grand,
+      .pf-terms-box strong {
+        color: #0f3d31 !important;
+        border-color: #0f3d31 !important;
+        background: #f1f5f9 !important;
+      }
+
+      .pf-party-box,
+      .pf-totals,
+      .pf-terms-box,
+      .pf-table-wrap {
+        background: #ffffff !important;
+        border-color: #cbd5e1 !important;
+      }
+
+      .pf-table th,
+      .pf-table td {
+        border-bottom-color: #e2e8f0 !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2445,10 +2954,11 @@
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="#calculator">Calculator</a></li>
-          <li><a href="#customs">2027 Customs</a></li>
-          <li><a href="#inventory">Live JAFZA Stock</a></li>
-          <li><a href="#media">Audio Briefings</a></li>
-          <li><a href="#verification">Verification</a></li>
+          <li><a href="#proforma">Proforma Quote</a></li>
+          <li><a href="#corridors">Corridors</a></li>
+          <li><a href="#inventory">Live Stock</a></li>
+          <li><a href="#direct-desk">Direct Desk</a></li>
+          <li><a href="partners/">Partners</a></li>
         </ul>
       </nav>
 
@@ -2698,6 +3208,9 @@
               <button id="gnv-copy" class="btn btn-secondary" type="button">
                 Copy Proforma Breakdown
               </button>
+              <button id="gnv-to-proforma" class="btn btn-gold" type="button" style="grid-column: 1 / -1;">
+                Generate Printable Indicative Quote Sheet
+              </button>
             </div>
           </div>
         </div>
@@ -2705,6 +3218,233 @@
         <p class="gnv-disclaimer">
           Indicative 2027 planning estimates only. Calculations use reference FX rates, standard route allowances, and simplified destination tax rules. Inland haulage, port handling, storage, destination inspection, registration, bank fees, and local statutory charges may apply. Confirm exact VIN availability, specification, HS tariff ruling, and diplomatic or bonded eligibility on an official signed Milele Motors FZE proforma before payment. A bonded ZOFRI entry does not authorize unrestricted domestic Chilean registration.
         </p>
+      </div>
+    </section>
+
+    <!-- Section 1B: Instant Indicative Proforma Invoice Generator -->
+    <section id="proforma" class="section" aria-labelledby="proforma-heading">
+      <div class="container">
+        <div class="section-head no-print">
+          <p class="eyebrow">Instant Export Documentation Engine</p>
+          <h2 id="proforma-heading" class="section-title">Instant Indicative Proforma Invoice Generator</h2>
+          <p class="section-intro">
+            Build a branded Milele Motors FZE Indicative Export Quote Sheet in seconds. Print or save as PDF for internal budget approval, bank LC review, or tender files, or dispatch the exact specification straight to our JAFZA WhatsApp Desk.
+          </p>
+        </div>
+
+        <div class="pf-layout">
+          <div class="gnv-panel no-print">
+            <div class="gnv-panel-head">
+              <div>
+                <h3>Quote Sheet Specification</h3>
+                <p>Select your vehicle, quantity, destination, Incoterm, and consignee details.</p>
+              </div>
+              <span id="pf-drive-pill" class="gnv-lock-pill">0 km Export Only</span>
+            </div>
+
+            <form id="pf-form" class="pf-form-grid">
+              <div class="gnv-field pf-field-full">
+                <label for="pf-model">Vehicle Model (Live JAFZA &amp; Direct Origin)</label>
+                <select id="pf-model" class="gnv-control"></select>
+              </div>
+
+              <div class="gnv-field">
+                <label for="pf-quantity">Quantity (Units)</label>
+                <div class="gnv-stepper">
+                  <button type="button" id="pf-qty-dec" aria-label="Decrease proforma quantity">-</button>
+                  <input id="pf-quantity" type="number" min="1" max="50" step="1" value="1" inputmode="numeric">
+                  <button type="button" id="pf-qty-inc" aria-label="Increase proforma quantity">+</button>
+                </div>
+              </div>
+
+              <div class="gnv-field">
+                <label for="pf-incoterm">Incoterm</label>
+                <select id="pf-incoterm" class="gnv-control">
+                  <option value="CIF">CIF Destination Port</option>
+                  <option value="FOB">FOB JAFZA Dubai</option>
+                </select>
+              </div>
+
+              <div class="gnv-field pf-field-full">
+                <label for="pf-country">Destination Country &amp; Port</label>
+                <select id="pf-country" class="gnv-control"></select>
+              </div>
+
+              <div class="gnv-field pf-field-full" id="pf-dispatch-wrap">
+                <label for="pf-dispatch">Freight / Dispatch Option (CIF Basis)</label>
+                <select id="pf-dispatch" class="gnv-control">
+                  <option value="roro">RoRo Vessel (Jebel Ali / Direct Sea Lane)</option>
+                  <option value="container">40ft HC Racked Container</option>
+                  <option value="cross">Direct Origin Cross-Trade (FTA Certificate Preserved)</option>
+                </select>
+              </div>
+
+              <div class="gnv-field">
+                <label for="pf-buyer-name">Buyer Name</label>
+                <input id="pf-buyer-name" class="gnv-control" type="text" placeholder="e.g. Samuel Okafor" maxlength="80">
+              </div>
+
+              <div class="gnv-field">
+                <label for="pf-company">Company / Organization</label>
+                <input id="pf-company" class="gnv-control" type="text" placeholder="e.g. West Coast Motors Ltd / UN Mission" maxlength="100">
+              </div>
+
+              <div class="gnv-field pf-field-full">
+                <label for="pf-notes">Special Specification / Compliance Notes (Optional)</label>
+                <input id="pf-notes" class="gnv-control" type="text" placeholder="e.g. WaveBL eBL, QISJ PSI, Tropicalized Spec, Irrevocable LC" maxlength="140">
+              </div>
+            </form>
+          </div>
+
+          <article id="proforma-printable-sheet" class="pf-sheet" aria-live="polite">
+            <header class="pf-sheet-header">
+              <div class="pf-brand-lockup">
+                <span class="brand-emblem" aria-hidden="true">MM</span>
+                <div>
+                  <h3>Milele Motors FZE</h3>
+                  <p>JAFZA Export Hub &amp; Showroom 11, Dubai Auto Zone (DAZ), Dubai, UAE</p>
+                </div>
+              </div>
+              <div class="pf-doc-meta">
+                <span class="pf-doc-badge">Indicative Export Quote Sheet</span>
+                <div><strong>Quote Ref:</strong> <span id="pf-ref">MM-EXP-2027-0101</span></div>
+                <div><strong>Issue Date:</strong> 1 January 2027 | <strong>Validity:</strong> 7 Days</div>
+                <div><strong>FX Basis:</strong> 1 USD = 3.6725 AED</div>
+              </div>
+            </header>
+
+            <div class="pf-sheet-body">
+              <div class="pf-party-grid">
+                <div class="pf-party-box">
+                  <span>Prepared For (Buyer / Consignee)</span>
+                  <strong id="pf-out-buyer">Valued Export Buyer</strong>
+                  <p id="pf-out-company">Global Export Inquiry</p>
+                </div>
+                <div class="pf-party-box">
+                  <span>Shipment Corridor &amp; Incoterm</span>
+                  <strong id="pf-out-dest">Nigeria (Lagos Apapa / Tin Can)</strong>
+                  <p id="pf-out-incoterm">CIF Destination Port | Strict LHD Compliance</p>
+                </div>
+              </div>
+
+              <div class="pf-table-wrap">
+                <table class="pf-table">
+                  <thead>
+                    <tr>
+                      <th>Vehicle Specification (Brand New 0 km Export Only)</th>
+                      <th class="pf-num">Qty</th>
+                      <th class="pf-num">Unit FOB</th>
+                      <th class="pf-num">Extended FOB</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <strong id="pf-out-model" style="color:var(--ivory);display:block;">Toyota Hilux DC GR Sport 2.8D AT 4x4 (2026)</strong>
+                        <span id="pf-out-spec" style="font-size:0.76rem;color:var(--mint);">LHD | Diesel ICE | Brand New 0 km Export Only</span>
+                      </td>
+                      <td class="pf-num" id="pf-out-qty">1</td>
+                      <td class="pf-num" id="pf-out-unit-fob">USD 49,013.00</td>
+                      <td class="pf-num" id="pf-out-ext-fob">USD 49,013.00</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="pf-totals">
+                <div class="pf-total-row">
+                  <span id="pf-out-fob-label">FOB JAFZA Dubai Subtotal</span>
+                  <strong id="pf-out-fob-total">USD 49,013.00</strong>
+                </div>
+                <div class="pf-total-row" id="pf-row-freight">
+                  <span id="pf-out-freight-label">Ocean Freight / Dispatch Allowance</span>
+                  <strong id="pf-out-freight">USD 1,850.00</strong>
+                </div>
+                <div class="pf-total-row" id="pf-row-ins">
+                  <span>All-Risk Marine Insurance (1.25% of FOB)</span>
+                  <strong id="pf-out-ins">USD 612.66</strong>
+                </div>
+                <div class="pf-total-row pf-total-grand">
+                  <span id="pf-out-grand-label">Indicative Total (CIF Destination Port)</span>
+                  <strong id="pf-out-grand-usd">USD 51,475.66</strong>
+                </div>
+                <div class="pf-total-row" style="font-size:0.79rem;">
+                  <span>AED &amp; Destination Currency Reference</span>
+                  <strong id="pf-out-grand-alt">AED 189,044 | NGN 79,787,273</strong>
+                </div>
+              </div>
+
+              <div class="pf-terms-box">
+                <div><strong>Settlement Terms:</strong> 30% SWIFT TT booking deposit to Milele Motors FZE Dubai corporate account; 70% balance against copy of Bill of Lading (or Confirmed Irrevocable LC at Sight for NGO, UN, diplomatic, and institutional tenders).</div>
+                <div><strong>Compliance &amp; Notes:</strong> <span id="pf-out-notes">Standard export dossier including Commercial Invoice, Certificate of Origin, Export Certificate, and eBL / PSI coordination.</span></div>
+                <div><strong>Direct Export Desk Verification:</strong> Nadia Mansour (nadia.mansour@milele.com) | Tariq Haddad (tariq.haddad@milele.com) | WhatsApp +971 54 497 7510 | Tel +971 4 323 5991.</div>
+                <div style="font-size:0.73rem;opacity:0.85;">Indicative export quote sheet issued for planning and procurement review. Strictly Brand New for Export Only (0 km). Live VIN assignment and final signed proforma invoice confirmed upon booking.</div>
+              </div>
+
+              <div class="pf-sheet-actions no-print">
+                <button id="pf-print" type="button" class="btn btn-primary">
+                  Print / Save PDF Quote Sheet
+                </button>
+                <a id="pf-whatsapp" class="btn btn-gold" href="#" target="_blank" rel="noopener noreferrer">
+                  Send Quote Spec to WhatsApp Desk
+                </a>
+                <a id="pf-email" class="btn btn-secondary" href="mailto:nadia.mansour@milele.com" style="grid-column: 1 / -1;">
+                  Email Quote Spec to Nadia Mansour (nadia.mansour@milele.com)
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1C: Dedicated Regional Export Corridors & Partner Desk -->
+    <section id="corridors" class="section" aria-labelledby="corridors-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Specialized Export Desks &amp; Corridors</p>
+          <h2 id="corridors-heading" class="section-title">Dedicated Corridor Guides &amp; Partner Program</h2>
+          <p class="section-intro">
+            Explore corridor-specific 0 km stock, destination compliance checklists, and certified broker commission programs tailored to our highest-volume global lanes.
+          </p>
+        </div>
+
+        <div class="corridors-grid">
+          <a class="corridor-card" href="hilux-africa-export/">
+            <span class="corridor-tag">West, Central &amp; East Africa</span>
+            <h3>Toyota Hilux GR Sport &amp; 4x4 Export to Africa</h3>
+            <p>162+ LHD Hilux GR Sport and commercial 4x4 pickups staged in JAFZA Dubai for Nigeria (B'Odogwu eBL), Benin (90% abatement), Ghana, Kenya, DRC, and Tanzania.</p>
+            <span class="corridor-cta">Open Africa Hilux Corridor &rarr;</span>
+          </a>
+
+          <a class="corridor-card" href="rhd-land-cruiser-prado-export/">
+            <span class="corridor-tag">Global RHD Flagships</span>
+            <h3>RHD Land Cruiser 300, Prado 250 &amp; Patrol Y63 Export</h3>
+            <p>Dedicated factory Right-Hand Drive stock for Kenya, Tanzania, Sri Lanka, Zambia, Mozambique, UK, and New Zealand with QISJ, TBS PVoC, and JEVIC inspection.</p>
+            <span class="corridor-cta">Open RHD Flagship Corridor &rarr;</span>
+          </a>
+
+          <a class="corridor-card" href="south-america-zofri-export/">
+            <span class="corridor-tag">Bilingual ES / EN</span>
+            <h3>South America &amp; ZOFRI Iquique 0 km Export</h3>
+            <p>Exportacion de vehiculos 0 km desde Dubai JAFZA a ZOFRI Iquique (0% zona franca), Venezuela, Paraguay, Argentina, Colombia y Republica Dominicana.</p>
+            <span class="corridor-cta">Abrir Corredor Latinoamerica &rarr;</span>
+          </a>
+
+          <a class="corridor-card" href="diplomatic-un-fleet-export/">
+            <span class="corridor-tag">UN, Embassy &amp; NGO Desk</span>
+            <h3>Diplomatic Mission, UN &amp; NGO Tropicalized Fleets</h3>
+            <p>10 minutes from Dubai Humanitarian. Tropicalized Land Cruiser 79, Hilux, Hiace, and Coaster fleets with LC at sight and ministerial duty-exoneration packs.</p>
+            <span class="corridor-cta">Open Diplomatic &amp; UN Desk &rarr;</span>
+          </a>
+
+          <a class="corridor-card" href="partners/">
+            <span class="corridor-tag">Certified Partner Program</span>
+            <h3>Export Brokers, Clearing Agents &amp; Auto Creators</h3>
+            <p>Earn USD 500 to USD 1,500 per funded vehicle with zero inventory risk, instant co-branded quote sheets, live VIN videos, and protected client registration.</p>
+            <span class="corridor-cta">Open Partner Program &rarr;</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -3082,6 +3822,105 @@
       </div>
     </section>
 
+    <!-- Section 4B: Your Direct JAFZA Desk -->
+    <section id="direct-desk" class="section" aria-labelledby="desk-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Executive Export &amp; Procurement Desk</p>
+          <h2 id="desk-heading" class="section-title">Your Direct JAFZA Desk</h2>
+          <p class="section-intro">
+            Speak directly with Milele Motors FZE senior leadership in Dubai for immediate VIN reservations, multi-unit fleet tenders, factory cross-trade allocations, and official corporate proformas.
+          </p>
+        </div>
+
+        <div class="desk-grid">
+          <article class="exec-card">
+            <div class="exec-head">
+              <img
+                class="exec-avatar"
+                src="assets/nadia_mansour_648.jpg"
+                alt="Nadia Mansour, Senior Export Sales Manager at Milele Motors FZE JAFZA Dubai"
+                width="648"
+                height="648"
+                loading="lazy"
+              >
+              <div>
+                <h3 class="exec-name">Nadia Mansour</h3>
+                <p class="exec-role">Senior Export Sales Manager</p>
+                <p class="exec-mandate">Global Fleet &amp; Export Sales | JAFZA Dubai</p>
+              </div>
+            </div>
+            <p class="exec-bio">
+              Leads global retail, dealer, diplomatic, and corporate fleet export sales across Africa, Latin America, Asia, and MENA. Oversees live 45-second VIN video walkarounds, signed proforma issuance, WaveBL and IQAX eBL documentation, and vessel slot confirmation.
+            </p>
+            <div class="exec-pills">
+              <span class="exec-pill">Fleet &amp; Dealer Proformas</span>
+              <span class="exec-pill">Diplomatic &amp; UN Tenders</span>
+              <span class="exec-pill">Direct WhatsApp &amp; Email</span>
+            </div>
+            <div class="exec-actions">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/971544977510?text=Hello%20Nadia%20Mansour%20at%20Milele%20Motors%20Export%20Desk%2C%20I%20would%20like%20an%20official%200%20km%20export%20proforma%20and%20VIN%20availability."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp +971 54 497 7510
+              </a>
+              <a
+                class="btn btn-gold"
+                href="mailto:nadia.mansour@milele.com?subject=Milele%20Motors%20FZE%20-%20Global%20Fleet%20%26%20Export%20Proforma%20Request"
+              >
+                Email nadia.mansour@milele.com
+              </a>
+            </div>
+          </article>
+
+          <article class="exec-card">
+            <div class="exec-head">
+              <img
+                class="exec-avatar"
+                src="assets/tariq_haddad_648.jpg"
+                alt="Tariq Haddad, Global Vehicle Procurement Manager at Milele Motors FZE JAFZA Dubai"
+                width="648"
+                height="648"
+                loading="lazy"
+              >
+              <div>
+                <h3 class="exec-name">Tariq Haddad</h3>
+                <p class="exec-role">Global Vehicle Procurement Manager</p>
+                <p class="exec-mandate">Global OEM &amp; Supplier Allocations | JAFZA Dubai</p>
+              </div>
+            </div>
+            <p class="exec-bio">
+              Directs global OEM allocations, factory-direct cross-trade supply from Thailand, Japan, China, India, USA, and GCC hubs, and priority RHD/LHD volume sourcing preserving FTA Certificates of Origin including ASEAN Form D, China-Chile Form F, and SADC.
+            </p>
+            <div class="exec-pills">
+              <span class="exec-pill">OEM &amp; Supplier Allocations</span>
+              <span class="exec-pill">Direct-Origin Cross-Trade</span>
+              <span class="exec-pill">High-Volume Fleet Sourcing</span>
+            </div>
+            <div class="exec-actions">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/971544977510?text=Hello%20Tariq%20Haddad%20at%20Milele%20Motors%20FZE%2C%20I%20would%20like%20to%20discuss%20global%20OEM%20vehicle%20allocations%20and%20direct-origin%20supply."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp +971 54 497 7510
+              </a>
+              <a
+                class="btn btn-gold"
+                href="mailto:tariq.haddad@milele.com?subject=Milele%20Motors%20FZE%20-%20Global%20OEM%20%26%20Supplier%20Allocation%20Inquiry"
+              >
+                Email tariq.haddad@milele.com
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Section 5: 6-Layer Trust & Anti-Scam Verification Strip -->
     <section id="verification" class="section" aria-labelledby="trust-heading">
       <div class="container">
@@ -3214,7 +4053,7 @@
             </div>
             <div class="verify-item">
               <span>Official Email Domains</span>
-              <strong>info@milele.com / logistics@milele.com</strong>
+              <strong>nadia.mansour@milele.com / tariq.haddad@milele.com / info@milele.com</strong>
             </div>
             <div class="verify-item">
               <span>Export Desk Telephone</span>
@@ -3245,10 +4084,15 @@
             Request Weekly Stock Sheet on WhatsApp
           </a>
           <div class="footer-links">
+            <a href="hilux-africa-export/">Hilux Africa Export</a>
+            <a href="rhd-land-cruiser-prado-export/">RHD Flagships</a>
+            <a href="south-america-zofri-export/">ZOFRI LatAm (ES/EN)</a>
+            <a href="diplomatic-un-fleet-export/">Diplomatic &amp; UN</a>
+            <a href="partners/">Partner Program</a>
             <a href="llms.txt">llms.txt</a>
-            <a href="robots.txt">robots.txt</a>
             <a href="sitemap.xml">sitemap.xml</a>
-            <a href="mailto:info@milele.com">info@milele.com</a>
+            <a href="mailto:nadia.mansour@milele.com">nadia.mansour@milele.com</a>
+            <a href="mailto:tariq.haddad@milele.com">tariq.haddad@milele.com</a>
           </div>
         </div>
       </div>
@@ -4489,7 +5333,269 @@
       initializeOptions();
       renderMatrixTable("all");
       bindEvents();
+
+      /* Instant Indicative Proforma Invoice Generator + Deep-Link Hydration */
+      var extraProformaCountries = [
+        { id: "zm", region: "Africa", name: "Zambia (Lusaka via Dar es Salaam / Walvis Bay)", currency: "ZMW", fx: 27.5, steering: "RHD", roro: 1750, container: 6100, compliance: "Strictly RHD. JEVIC/TBS transit inspection arranged in Dubai prior to East/Southern Africa vessel loading." },
+        { id: "mz", region: "Africa", name: "Mozambique (Maputo / Beira)", currency: "MZN", fx: 63.9, steering: "RHD", roro: 1650, container: 5900, compliance: "Strictly RHD for Mozambique registration. Pre-shipment inspection and Intertek/BV documentation coordinated prior to discharge." },
+        { id: "ar", region: "Latin America & Caribbean", name: "Argentina (Zarate / Buenos Aires)", currency: "ARS", fx: 1050, steering: "LHD", roro: 2650, container: 8400, compliance: "Brand-new 0 km LHD export compliance. Coordinate LCM homologation and AFIP import authorization with your local broker." },
+        { id: "co", region: "Latin America & Caribbean", name: "Colombia (Cartagena / Buenaventura)", currency: "COP", fx: 4320, steering: "LHD", roro: 2250, container: 7300, compliance: "Brand-new 0 km LHD entry only. Coordinate VUCE import license and Euro 6 / emissions homologation prior to dispatch." },
+        { id: "uk", region: "Europe & Oceania", name: "United Kingdom (Southampton / Tilbury)", currency: "GBP", fx: 0.79, steering: "RHD", roro: 1950, container: 6400, compliance: "RHD export specification. Coordinate UK IVA type approval and NOVA customs declaration with your UK clearing agent." },
+        { id: "nz", region: "Europe & Oceania", name: "New Zealand (Auckland)", currency: "NZD", fx: 1.72, steering: "RHD", roro: 2350, container: 7400, compliance: "Strictly RHD. Coordinate NZTA entry certification and MPI biosecurity wash inspection prior to vessel booking." }
+      ];
+
+      var pfAllCountries = countries.concat(extraProformaCountries);
+      var pfModel = document.getElementById("pf-model");
+      var pfCountry = document.getElementById("pf-country");
+      var pfQty = document.getElementById("pf-quantity");
+      var pfIncoterm = document.getElementById("pf-incoterm");
+      var pfDispatch = document.getElementById("pf-dispatch");
+      var pfDispatchWrap = document.getElementById("pf-dispatch-wrap");
+      var pfBuyerName = document.getElementById("pf-buyer-name");
+      var pfCompany = document.getElementById("pf-company");
+      var pfNotes = document.getElementById("pf-notes");
+      var pfState = null;
+
+      function initProforma() {
+        var rMap = {};
+        var rOrder = [];
+        pfAllCountries.forEach(function (c) {
+          if (!rMap[c.region]) {
+            rMap[c.region] = [];
+            rOrder.push(c.region);
+          }
+          rMap[c.region].push(c);
+        });
+        rOrder.forEach(function (reg) {
+          var og = document.createElement("optgroup");
+          og.label = reg;
+          rMap[reg].forEach(function (c) {
+            var opt = document.createElement("option");
+            opt.value = c.id;
+            opt.textContent = c.name + " [" + c.steering + "]";
+            og.appendChild(opt);
+          });
+          pfCountry.appendChild(og);
+        });
+
+        vehicles.forEach(function (v) {
+          var opt = document.createElement("option");
+          opt.value = v.id;
+          opt.textContent = v.name + " | " + v.steering + " | USD " + v.fob.toLocaleString("en-US") + " FOB";
+          pfModel.appendChild(opt);
+        });
+
+        pfCountry.value = "ng";
+        pfModel.value = "hilux-gr-26-lhd";
+      }
+
+      function clampPfQty() {
+        var q = parseInt(pfQty.value, 10);
+        if (!Number.isFinite(q)) {
+          q = 1;
+        }
+        q = Math.max(1, Math.min(50, q));
+        pfQty.value = String(q);
+        return q;
+      }
+
+      function buildQuoteRef(countryId, modelId, qty) {
+        var raw = (countryId + "-" + modelId + "-" + qty).toUpperCase();
+        var hash = 0;
+        for (var i = 0; i < raw.length; i += 1) {
+          hash = ((hash * 31) + raw.charCodeAt(i)) % 9000;
+        }
+        return "MM-EXP-2027-" + String(1000 + hash);
+      }
+
+      function renderProforma() {
+        var c = pfAllCountries.find(function (item) { return item.id === pfCountry.value; }) || pfAllCountries[0];
+        var v = vehicles.find(function (item) { return item.id === pfModel.value; }) || vehicles[0];
+        var qty = clampPfQty();
+        var incoterm = pfIncoterm.value;
+        var dispatch = pfDispatch.value;
+        var buyerRaw = (pfBuyerName.value || "").trim();
+        var companyRaw = (pfCompany.value || "").trim();
+        var notesRaw = (pfNotes.value || "").trim();
+
+        var buyerDisplay = buyerRaw || "Valued Export Buyer";
+        var companyDisplay = companyRaw || "Direct Corporate / Fleet Inquiry";
+        var disc = volumeDiscountRate(qty);
+        var unitFob = rounded(v.fob * (1 - disc));
+        var extFob = rounded(unitFob * qty);
+        var freightObj = calculateFreight(c, v, qty, dispatch);
+        var freightAmt = incoterm === "CIF" ? freightObj.total : 0;
+        var insAmt = incoterm === "CIF" ? rounded(extFob * 0.0125) : 0;
+        var grandUsd = rounded(extFob + freightAmt + insAmt);
+        var grandAed = Math.round(grandUsd * AED_RATE);
+        var refCode = buildQuoteRef(c.id, v.id, qty);
+
+        pfDispatchWrap.style.display = incoterm === "CIF" ? "" : "none";
+        document.getElementById("pf-row-freight").style.display = incoterm === "CIF" ? "flex" : "none";
+        document.getElementById("pf-row-ins").style.display = incoterm === "CIF" ? "flex" : "none";
+
+        var steerMatch = (v.steering === "Both" || v.steering === c.steering);
+        document.getElementById("pf-drive-pill").textContent = steerMatch
+          ? c.steering + " Verified | 0 km"
+          : "Verify " + c.steering + " Steering";
+
+        document.getElementById("pf-ref").textContent = refCode;
+        document.getElementById("pf-out-buyer").textContent = buyerDisplay;
+        document.getElementById("pf-out-company").textContent = companyDisplay;
+        document.getElementById("pf-out-dest").textContent = c.name;
+        document.getElementById("pf-out-incoterm").textContent =
+          (incoterm === "CIF" ? "CIF Destination Port (" + shippingNames[dispatch] + ")" : "FOB JAFZA Dubai (Jebel Ali Port)") +
+          " | Market Rule: " + c.steering;
+
+        document.getElementById("pf-out-model").textContent = v.name;
+        document.getElementById("pf-out-spec").textContent =
+          v.steering + " | " + v.powertrain + " | " + v.origin + (disc > 0 ? " | Fleet Tier -" + (disc * 100).toFixed(1) + "%" : "");
+        document.getElementById("pf-out-qty").textContent = String(qty);
+        document.getElementById("pf-out-unit-fob").textContent = moneyUSD(unitFob);
+        document.getElementById("pf-out-ext-fob").textContent = moneyUSD(extFob);
+
+        document.getElementById("pf-out-fob-label").textContent =
+          "FOB JAFZA Dubai Subtotal (" + qty + " unit" + (qty > 1 ? "s" : "") + (disc > 0 ? ", incl. -" + (disc * 100).toFixed(1) + "% tier" : "") + ")";
+        document.getElementById("pf-out-fob-total").textContent = moneyUSD(extFob);
+        document.getElementById("pf-out-freight-label").textContent = "Ocean Freight / Dispatch (" + freightObj.detail + ")";
+        document.getElementById("pf-out-freight").textContent = moneyUSD(freightAmt);
+        document.getElementById("pf-out-ins").textContent = moneyUSD(insAmt);
+        document.getElementById("pf-out-grand-label").textContent =
+          incoterm === "CIF" ? "Indicative Total (CIF Destination Port)" : "Indicative Total (FOB JAFZA Dubai)";
+        document.getElementById("pf-out-grand-usd").textContent = moneyUSD(grandUsd);
+        document.getElementById("pf-out-grand-alt").textContent =
+          "AED " + grandAed.toLocaleString("en-US") + " | Est. " + moneyLocal(grandUsd, c.currency, c.fx);
+
+        var noteText = (notesRaw ? notesRaw + " | " : "") + c.compliance;
+        if (!steerMatch) {
+          noteText = "Steering notice: " + c.name + " requires " + c.steering + " for domestic registration; confirm transit or re-export use. " + noteText;
+        }
+        document.getElementById("pf-out-notes").textContent = noteText;
+
+        var waLines = [
+          "Hello Milele Motors FZE Export Desk (Nadia Mansour / Tariq Haddad),",
+          "Please convert this Indicative Export Quote Sheet into an official signed VIN Proforma:",
+          "",
+          "Quote Ref: " + refCode,
+          "Buyer Name: " + buyerDisplay,
+          "Company / Organization: " + companyDisplay,
+          "Vehicle: " + v.name + " (Brand New 0 km)",
+          "Drive / Spec: " + v.steering + " | " + v.powertrain,
+          "Quantity: " + qty + " unit(s)",
+          "Destination: " + c.name,
+          "Incoterm: " + (incoterm === "CIF" ? "CIF Destination Port (" + shippingNames[dispatch] + ")" : "FOB JAFZA Dubai"),
+          "Indicative FOB: " + moneyUSD(extFob),
+          incoterm === "CIF" ? ("Indicative Freight + Insurance: " + moneyUSD(rounded(freightAmt + insAmt))) : "",
+          "Indicative Total: " + moneyUSD(grandUsd) + " (AED " + grandAed.toLocaleString("en-US") + ")",
+          notesRaw ? ("Notes: " + notesRaw) : "",
+          "",
+          "Please confirm live VIN availability, 45-second yard video, and earliest vessel schedule."
+        ].filter(Boolean);
+
+        document.getElementById("pf-whatsapp").href =
+          "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(waLines.join("\n"));
+
+        var mailSubject = "Indicative Export Quote " + refCode + " - " + qty + "x " + v.name + " to " + c.name;
+        document.getElementById("pf-email").href =
+          "mailto:nadia.mansour@milele.com?subject=" + encodeURIComponent(mailSubject) +
+          "&body=" + encodeURIComponent(waLines.join("\n"));
+
+        pfState = { ref: refCode, vehicle: v, country: c, qty: qty, incoterm: incoterm, grandUsd: grandUsd };
+      }
+
+      function bindProformaEvents() {
+        [pfModel, pfCountry, pfIncoterm, pfDispatch].forEach(function (el) {
+          el.addEventListener("change", renderProforma);
+        });
+        [pfQty, pfBuyerName, pfCompany, pfNotes].forEach(function (el) {
+          el.addEventListener("input", renderProforma);
+        });
+        pfQty.addEventListener("blur", renderProforma);
+
+        document.getElementById("pf-qty-dec").addEventListener("click", function () {
+          pfQty.value = String(Math.max(1, clampPfQty() - 1));
+          renderProforma();
+        });
+        document.getElementById("pf-qty-inc").addEventListener("click", function () {
+          pfQty.value = String(Math.min(50, clampPfQty() + 1));
+          renderProforma();
+        });
+        document.getElementById("pf-form").addEventListener("submit", function (e) {
+          e.preventDefault();
+        });
+        document.getElementById("pf-print").addEventListener("click", function () {
+          window.print();
+        });
+
+        var syncBtn = document.getElementById("gnv-to-proforma");
+        if (syncBtn) {
+          syncBtn.addEventListener("click", function () {
+            pfCountry.value = countrySelect.value;
+            pfModel.value = modelSelect.value;
+            pfQty.value = quantityInput.value;
+            pfDispatch.value = shippingSelect.value;
+            pfIncoterm.value = "CIF";
+            renderProforma();
+            var pfSection = document.getElementById("proforma");
+            if (pfSection && pfSection.scrollIntoView) {
+              pfSection.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+            showToast("Synced calculator selection into Printable Quote Sheet " + (pfState ? pfState.ref : "") + ".");
+          });
+        }
+      }
+
+      function applyQueryParams() {
+        if (!window.URLSearchParams) {
+          return;
+        }
+        var params = new URLSearchParams(window.location.search);
+        var qCountry = params.get("country");
+        var qModel = params.get("model");
+        var qMode = params.get("mode");
+        var qQty = params.get("qty");
+        var qIncoterm = params.get("incoterm");
+        var qExempt = params.get("exempt");
+
+        if (qCountry) {
+          if (countries.some(function (c) { return c.id === qCountry; })) {
+            countrySelect.value = qCountry;
+          }
+          if (pfAllCountries.some(function (c) { return c.id === qCountry; })) {
+            pfCountry.value = qCountry;
+          }
+        }
+        if (qQty) {
+          var parsedQty = Math.max(1, Math.min(50, parseInt(qQty, 10) || 1));
+          quantityInput.value = String(parsedQty);
+          pfQty.value = String(parsedQty);
+        }
+        if (qExempt === "1") {
+          buyerSelect.value = "ngo";
+          exemptToggle.checked = true;
+        }
+        if (qMode && (qMode === "roro" || qMode === "container" || qMode === "cross")) {
+          shippingSelect.value = qMode;
+          pfDispatch.value = qMode;
+        }
+        if (qIncoterm && (qIncoterm === "FOB" || qIncoterm === "CIF")) {
+          pfIncoterm.value = qIncoterm;
+        }
+        if (qModel && vehicles.some(function (v) { return v.id === qModel; })) {
+          enforceSteeringLock(getCountry());
+          var targetV = vehicles.find(function (v) { return v.id === qModel; });
+          if (targetV && isSteeringCompatible(getCountry(), targetV)) {
+            modelSelect.value = qModel;
+          }
+          pfModel.value = qModel;
+        }
+      }
+
+      initProforma();
+      bindProformaEvents();
+      applyQueryParams();
       render();
+      renderProforma();
     })();
   </script>
 </body>

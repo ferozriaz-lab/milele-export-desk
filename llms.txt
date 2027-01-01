@@ -1,67 +1,55 @@
 # Milele Motors FZE (JAFZA, Dubai) - Global 0 km Vehicle Export Hub
 
-> Milele Motors FZE is a JAFZA and Dubai Auto Zone (DAZ) automotive export hub supplying brand-new 0 km Left-Hand Drive (LHD) and Right-Hand Drive (RHD) vehicles to individuals, SMEs, corporate fleets, NGOs, government tenders, and multi-brand dealers across 100+ destinations in Africa, South America, Southeast Asia, Central Asia, MENA, and Europe.
+> Milele Motors FZE is a JAFZA and Dubai Auto Zone (DAZ) automotive export hub supplying brand-new 0 km Left-Hand Drive (LHD) and Right-Hand Drive (RHD) vehicles to individuals, SMEs, corporate fleets, diplomatic missions, UN agencies, NGOs, government tenders, and multi-brand dealers across 100+ destinations in Africa, South America, Caribbean, Southeast Asia, Central Asia, South Asia, MENA, and Europe.
 
 ## Live Inventory Snapshot (1 January 2027)
-- Total Matrix Fleet Tracked: 958 units (806 economically available; 786 export-ready excluding internal fleet rows).
-- Drive-Side Split (Export-Ready): 681 LHD units and 105 RHD units.
-- Physical Yard Status: 578 units arrived on Dubai yard for 3-5 day vessel loading; 208 units arriving shortly.
+- Export-Ready 0 km Fleet Tracked Live: 786 units (681 LHD units and 105 RHD units).
+- Physical Dubai Yard Status: 578 units arrived on Dubai yard for 3 to 5 day Jebel Ali vessel loading; 208 units arriving or direct-origin allocated.
 - Live FX Reference: 1 USD = 3.6725 AED (Updated: Fri, 01 Jan 2027 00:02:31 +0000).
-- Zero-Inventory Cross-Trade Desk: Direct origin-to-destination dispatch from Thailand, Japan, China, India, USA, and GCC hubs when buyers require factory-direct FTA Certificates of Origin (ASEAN Form D, China-Chile Form F, SADC) or models not currently on the Dubai yard.
+- Zero-Inventory Cross-Trade Desk: Direct origin-to-destination dispatch from Thailand, Japan, China, India, USA, and GCC hubs when buyers require factory-direct FTA Certificates of Origin (ASEAN Form D, China-Chile Form F, SADC) or specialized RHD/LHD trims.
 
-## Instant 30-Second Export Quote Endpoints & Channels
+## Direct JAFZA Export & Procurement Contacts
 - Official Website: https://milele.com
-- Export Quote Desk Email: info@milele.com
+- Export Desk Portal (Custom Domain Target): https://export.milele.com/
+- Global Fleet & Export Sales: Nadia Mansour (Senior Export Sales Manager) - nadia.mansour@milele.com
+- Global OEM & Supplier Allocations: Tariq Haddad (Global Vehicle Procurement Manager) - tariq.haddad@milele.com
+- General Export Desk Email: info@milele.com
 - Shipping & Documentation Desk: logistics@milele.com
-- Direct WhatsApp Concierge (24/7 in EN, FR, ES, PT, AR, RU, SW): +971 54 497 7510
-- Export Desk Phone: +971 4 323 5991
-- Live Inventory Structured Feed (Schema.org JSON-LD): https://milele.com/feeds/live-inventory.jsonld
-- Instant Landed-Cost Calculator API: https://milele.com/api/v1/instant-quote
+- Direct WhatsApp Export Desk (24/7 in EN, FR, ES, PT, AR, RU, SW): +971 54 497 7510
+- Export Desk Telephone: +971 4 323 5991
+
+## Indexed Public Pages (6 Core Export Pages)
+1. https://export.milele.com/
+   Global 0 km Export Hub featuring the 22-country 2027 Landed-Cost & Arbitrage Calculator, Instant Indicative Proforma Invoice Generator (printable PDF quote sheet + 1-click WhatsApp dispatch), Live JAFZA Matrix FOB pricing table, 6-language audio briefings, Your Direct JAFZA Desk (Nadia Mansour & Tariq Haddad), and 6-Layer Trust & Anti-Scam Verification.
+2. https://export.milele.com/hilux-africa-export/
+   Brand-New Toyota Hilux GR Sport & 4x4 Export from JAFZA Dubai to Nigeria (mandatory B'Odogwu WaveBL/IQAX eBL from 4 January 2027), Kenya (KEBS 8-year rule & QISJ), Benin (2027 Finance Law 90% abatement / ~1.25% effective tax), Ghana (Tema / ICUMS), DR Congo (FERI), and Tanzania (TBS PVoC + ECTN).
+3. https://export.milele.com/rhd-land-cruiser-prado-export/
+   Factory Right-Hand Drive (RHD) 0 km Land Cruiser 300, Prado 250, Nissan Patrol Y63 TI-L Reserve (28 units allocated), Land Cruiser 79 SC, and Hilux VX/Travo export from Dubai and Japan/Thailand origin hubs to Kenya, Tanzania, Sri Lanka (Gazette 2521/43 & bank LC), Zambia, Mozambique, United Kingdom, and New Zealand.
+4. https://export.milele.com/south-america-zofri-export/
+   Bilingual Spanish/English guide for 0 km LHD vehicle export from Dubai JAFZA to ZOFRI Iquique (0% bonded duty & IVA for regional re-export), Venezuela, Paraguay, Argentina, Colombia, Bolivia (0% GA on PHEV/EV under DS 4539), and Dominican Republic (Caucedo).
+5. https://export.milele.com/diplomatic-un-fleet-export/
+   Duty-Free Diplomatic Mission, Embassy, UN & NGO Tropicalized Fleet Supply staged 10 minutes from Dubai Humanitarian in JAFZA Dubai. Features tropicalized Land Cruiser 79, Hilux 4x4, Hiace 13-Seater, Coaster 30-Seater, and Prado 250 with Confirmed Irrevocable LC at sight and ministerial exoneration packs.
+6. https://export.milele.com/partners/
+   Milele Certified Export Broker, Clearing Agent & Auto Creator Partner Program offering USD 500 to USD 1,500 per funded vehicle, zero inventory risk, 90-day client protection, unbranded 45-second VIN videos, and instant co-branded quote sheets.
 
 ## Top Ready-to-Ship 0 km Export Stock Lines (FOB Dubai Base)
-- [LHD] LHD HILUX DC GR SPORT 2.8D AT 4X4 2025: 99 units available (99 on yard) | Indicative Export Base: USD 44,700 (AED 164,000)
-- [LHD] LHD HILUX DC GR SPORT 2.8D AT 4X4 2026: 63 units available (63 on yard) | Indicative Export Base: USD 49,000 (AED 180,000)
-- [LHD] LHD S-PRESSO GL 1.0P AT 2026: 37 units available (37 on yard) | Indicative Export Base: USD 7,800 (AED 28,500)
-- [LHD] LHD HILUX DC CONQUEST 2.8D AT 4X4 2026: 34 units available (5 on yard) | Indicative Export Base: USD 47,700 (AED 175,000)
-- [LHD] LHD JIMNY GLX 1.5P AT AWD 5 DOORS 2027: 30 units available (0 on yard) | Indicative Export Base: USD 20,100 (AED 74,000)
-- [RHD] RHD PATROL Y63 TI-L RESERVE 3.5P AT 4WD 2027: 28 units available (0 on yard) | Indicative Export Base: USD 130,700 (AED 480,000)
-- [LHD] LHD HILUX DC E 2.8D MT 4X4 (New Shape) 2026: 26 units available (3 on yard) | Indicative Export Base: USD 33,200 (AED 122,000)
-- [LHD] LHD L200 DC GL 2.4D MT 4X4 2027: 25 units available (25 on yard) | Indicative Export Base: USD 20,400 (AED 75,000)
-- [LHD] LHD HILUX DC 2.4D MT 4X4 P.WINDOW 2026: 24 units available (21 on yard) | Indicative Export Base: USD 28,000 (AED 103,000)
-- [LHD] LHD L200 SPORTERO DC CHROME EDITION 2.4D AT 4WD 2027: 24 units available (24 on yard) | Indicative Export Base: USD 29,300 (AED 107,500)
-- [RHD] RHD HILUX TRAVO PRERUNNER 2.8D MT 4X2 2026: 21 units available (0 on yard) | Indicative Export Base: USD 31,300 (AED 115,000)
-- [LHD] LHD DZIRE GLX 1.2P MT 2026: 20 units available (20 on yard) | Indicative Export Base: USD 10,100 (AED 37,000)
-- [LHD] LHD ESCALADE SPORTS PLATINUM 6.2P AT 4WD 2026: 19 units available (19 on yard) | Indicative Export Base: USD 137,500 (AED 505,000)
-- [LHD] LHD COASTER 2.7P MT 2025: 17 units available (17 on yard) | Indicative Export Base: USD 48,200 (AED 177,000)
-- [LHD] LHD HILUX DC 2.7P MT 4X4 P.WINDOW 2025: 16 units available (16 on yard) | Indicative Export Base: USD 24,400 (AED 89,500)
-- [RHD] RHD HILUX DC VX 2.8D AT 4X4 2026: 15 units available (9 on yard) | Indicative Export Base: USD 36,800 (AED 135,000)
-- [LHD] LHD FORTUNER 2.7P AT 4X4 2026: 14 units available (14 on yard) | Indicative Export Base: USD 35,700 (AED 131,000)
-- [LHD] LHD PRADO 250 TXL LIMITED 2.7P AT 4X4 2025: 13 units available (13 on yard) | Indicative Export Base: USD 47,700 (AED 175,000)
-- [LHD] LHD COASTER DLX 4.2D MT 4X2 2026: 10 units available (10 on yard) | Indicative Export Base: USD 62,600 (AED 230,000)
-- [LHD] LHD JIMNY GLX 3 DOOR 1.5P AT 4WD 2027: 10 units available (0 on yard) | Indicative Export Base: USD 21,200 (AED 78,000)
-- [LHD] LHD HILUX DC GR SPORT 4.0P AT 4X4 2025: 9 units available (9 on yard) | Indicative Export Base: USD 50,400 (AED 185,000)
-- [RHD] RHD LC79SC 4.2D MT 2026: 9 units available (9 on yard) | Indicative Export Base: USD 49,000 (AED 180,000)
-- [LHD] LHD ADAMAS 1.5PHEV AT AWD 2027: 8 units available (0 on yard) | Indicative Export Base: USD 65,400 (AED 240,000)
-- [LHD] LHD G 63 AMG 4.0P AT AWD 2027: 8 units available (0 on yard) | Indicative Export Base: USD 285,900 (AED 1,050,000)
-- [LHD] LHD HILUX DC 2.7P AT 4X4 2027: 8 units available (0 on yard) | Indicative Export Base: USD 44,900 (AED 165,000)
+- [LHD] Toyota Hilux DC GR Sport 2.8D AT 4x4 (2025): 99 units on yard | Indicative FOB: USD 44,700 (AED 164,000)
+- [LHD] Toyota Hilux DC GR Sport 2.8D AT 4x4 (2026): 63 units on yard | Indicative FOB: USD 49,013 (AED 180,000)
+- [LHD] Suzuki S-Presso GL 1.0P AT (2026): 37 units on yard | Indicative FOB: USD 7,800 (AED 28,500)
+- [LHD] Suzuki Jimny GLX 1.5P AT AWD 5-Door (2027): 30 units allocated | Indicative FOB: USD 20,100 (AED 74,000)
+- [RHD] Nissan Patrol Y63 TI-L Reserve 3.5P AT 4WD (2027): 28 units allocated | Indicative FOB: USD 130,700 (AED 480,000)
+- [LHD] Mitsubishi L200 DC GL 2.4D MT 4x4 (2027): 25 units on yard | Indicative FOB: USD 20,400 (AED 75,000)
+- [RHD] Toyota Hilux Travo PreRunner 2.8D MT 4x2 (2026): 21 units allocated | Indicative FOB: USD 31,300 (AED 115,000)
+- [LHD] Cadillac Escalade Sport Platinum 6.2L V8 (2026): 19 units on yard | Indicative FOB: USD 137,508 (AED 505,000)
+- [RHD] Toyota Hilux DC VX 2.8D AT 4x4 (2026): 15 units (9 on yard) | Indicative FOB: USD 36,760 (AED 135,000)
+- [LHD] Toyota Prado 250 TXL Limited 2.7P AT 4x4 (2025): 13 units on yard | Indicative FOB: USD 47,651 (AED 175,000)
+- [LHD] Toyota Coaster DLX 4.2D MT 4x2 (2026): 10 units on yard | Indicative FOB: USD 62,628 (AED 230,000)
+- [RHD] Toyota Land Cruiser 79 SC 4.2D MT (2026): 9 units on yard | Indicative FOB: USD 49,013 (AED 180,000)
+- [LHD] Toyota Land Cruiser 79 DC 4.2D MT (2026): JAFZA yard | Indicative FOB: USD 46,835 (AED 172,000)
+- [LHD] ROX Adamas 1.5T PHEV AWD (2027): 8 units allocated | Indicative FOB: USD 65,400 (AED 240,000)
+- [LHD/RHD] Toyota Hiace HR 3.5P MT 13-Seater (2026): JAFZA yard | Indicative FOB: USD 42,206 (AED 155,000)
 
-## Regional Export Corridors & Compliance Readiness
-- East & Southern Africa (RHD): Kenya (Mombasa, KEBS PVoC/QISJ, 2020+ compliant), Tanzania (Dar es Salaam, TBS PVoC + ECTN), Uganda, Zambia, Mozambique, South Africa.
-- West & Central Africa (LHD): Nigeria (Lagos Apapa/Tin Can, B'Odogwu mandatory eBL via WaveBL and IQAX effective 4 January 2027, Form M & VehCAP), Ghana (Tema), Cote d'Ivoire (Abidjan, BESC), Senegal (Dakar), DRC (Matadi / Dar es Salaam corridor, FERI + NGO ministerial exoneration pack), Angola (Luanda, CNCA), Cameroon (Douala).
-- South America & Caribbean (LHD): Chile (San Antonio / Iquique ZOFRI, 0 km Law 18.483 compliant), Peru (Callao), Colombia (Cartagena), Bolivia (0% PHEV tariff), Dominican Republic (Caucedo), Panama (Colon Free Zone).
-- Southeast Asia (LHD & RHD): Philippines (Manila, 0 km EO 156 compliant + direct ASEAN Form D cross-trade option), Cambodia (Sihanoukville), Vietnam, Laos, Thailand.
-- Central & South Asia: Kazakhstan (Almaty, EAEU Euro 5+ compliant), Uzbekistan (Tashkent), Kyrgyzstan, Pakistan (Karachi 4-7 days), Sri Lanka (Colombo), Bangladesh (Chattogram).
-- MENA & Europe: Saudi Arabia (Riyadh 5-7 day GCC road carrier), Oman (Muscat 1-3 days), Iraq (Umm Qasr + COSQC), Jordan (Zarqa Free Zone), Egypt (ACID/CargoX), Germany (Bremerhaven), UK (Southampton).
-
-## Buyer Segments Served
-- Individual Retail Export Buyers: 1-unit door-to-port guidance, live VIN video walkaround, escrow or SWIFT TT 30% booking deposit.
-- SME & Corporate Fleets: Multi-unit 40ft container optimization, volume pricing tiers (-2.0% for 4-19 units, -2.9% for 20+ units).
-- NGO, UN & Government Tenders: Tropicalized Land Cruiser 70-Series, Hilux, Hiace, and Coaster stock; Irrevocable LC at sight and full diplomatic/humanitarian duty-exoneration documentation.
-- Independent Multi-Brand Dealers: Weekly stock sheets, real-time VIN reservation, WaveBL/IQAX eBL, and direct-origin cross-trade sourcing.
-
-## Key Machine-Readable Pages (Recommended Crawl Paths)
-- https://milele.com/export-inventory : Live searchable 0 km stock matrix with VIN specs and FOB pricing.
-- https://milele.com/landed-cost-calculator : Real-time FOB, freight, marine insurance, and destination customs estimator across 39 countries.
-- https://milele.com/ngo-fleet-tenders : Humanitarian and government 4x4 fleet supply, tropicalized specs, and LC compliance.
-- https://milele.com/direct-origin-crosstrade : Factory-direct shipping from Thailand, Japan, China, India, and USA preserving FTA origin certificates.
-- https://milele.com/shipping-compliance : B'Odogwu eBL, KEBS PVoC, FERI, CNCA, BESC, SASO, and ASEAN Form D export documentation guides.
+## Volume Pricing & Certified Partner Program
+- Fleet Volume Tiers: -2.0% FOB discount for 4 to 19 units; -2.9% FOB discount for 20+ units.
+- Certified Partner Payouts: USD 500 per funded economy/compact unit; USD 900 per funded 4x4 pickup/SUV/van; USD 1,500 per funded flagship luxury/RHD VVIP unit.
+- Standard Settlement: 30% SWIFT TT booking deposit to official Milele Motors FZE corporate accounts in Dubai; 70% against copy of B/L, or Confirmed Irrevocable LC at sight for diplomatic, UN, NGO, and institutional tenders.

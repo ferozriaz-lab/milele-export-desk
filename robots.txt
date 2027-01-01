@@ -1,35 +1,8 @@
-# MileleFleet.com - Milele Motors FZE (JAFZA Dubai)
-# Machine-readable catalog index: https://milelefleet.com/llms.txt
+# Milele Motors FZE (JAFZA Dubai) - Global Export Desk
+# Machine-readable catalog index: https://export.milele.com/llms.txt
 
 User-agent: *
 Allow: /
 Allow: /llms.txt
 
-# Explicit AI Search, Citation, and Agent Crawler Access (GEO / AEO)
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Meta-ExternalAgent
-Allow: /
-
-Sitemap: https://milelefleet.com/sitemap.xml
+Sitemap: https://export.milele.com/sitemap.xml
